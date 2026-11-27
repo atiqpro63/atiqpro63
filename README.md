@@ -46,9 +46,9 @@ I’m working toward a foundation that connects:
 
 | Project | Status | What I'm working toward |
 | --- | --- | --- |
-| [UET Hub](https://github.com/atiqpro63/uet-hub) | Early-stage prototype | A student-focused hub for academic resources and class utilities |
-| [Chronos](https://github.com/atiqpro63/chronos) | Planning stage | A productivity and time-management project |
-| [Python Learning Roadmap](https://github.com/atiqpro63) | Learning in progress | Notes, examples, diagrams, and exercises as I learn |
+| [UET Hub](https://atiqpro63.github.io) | Early-stage prototype | A student-focused hub for academic resources and class utilities |
+| [Chronos](https://atiqpro63.github.io) | Planning stage | A productivity and time-management project |
+| [Python Learning Roadmap](https://atiqpro63.github.io) | Learning in progress | Notes, examples, diagrams, and exercises as I learn |
 
 I’ll update this section with demos, screenshots, setup instructions, and concrete features as each project develops.
 
@@ -62,7 +62,7 @@ I’ll update this section with demos, screenshots, setup instructions, and conc
 
 ## 🤝 Connect
 
-- **GitHub:** [@atiqpro63](https://github.com/atiqpro63)
+- **GitHub:** [@atiqpro63](https://atiqpro63.github.io)
 - **LinkedIn:** Add my personal LinkedIn profile once it is set up
 
 ---
